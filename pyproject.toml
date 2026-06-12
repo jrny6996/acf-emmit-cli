@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jockey"
+version = "0.1.0"
+description = "Emmet-style shorthand for ACF block field groups"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+jockey = "jockey.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["jockey*"]
